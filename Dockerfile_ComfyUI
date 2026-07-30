@@ -1,0 +1,26 @@
+# ComfyUI video-generation workshop image.
+#
+# Derived from the base workshop image (vv1005/aidev-workshop:v10). The only
+# addition is jupyter-server-proxy, which lets the ComfyUI web UI (started on
+# localhost:9000 inside the notebook) be reached through the pod's own Jupyter
+# server at  https://notebooks.amd.com/<pod-name>/proxy/9000/  — so no dedicated
+# app Service or hardcoded nginx port is needed per workshop.
+#
+# This is a thin layer: the ~10GB base (ROCm 7.0.2 / PyTorch 2.8.0 / py3.12 +
+# ComfyUI) is inherited unchanged; only the small jupyter-server-proxy package
+# is added on top.
+#
+# Build & push (to danielwangamd, image kept as aidev-workshop:v11):
+#   docker build -f Dockerfile_ComfyUI -t danielwangamd/aidev-workshop:v11 .
+#   docker push danielwangamd/aidev-workshop:v11
+FROM vv1005/aidev-workshop:v10
+
+# --trusted-host: the AMD corporate network runs TLS inspection (Zscaler), which
+# breaks pip's certificate verification against PyPI during the build. Trusting
+# the PyPI hosts is build-time only and does not change the runtime image; it is
+# also harmless when building on a non-inspected network. Remove these two flags
+# if you build somewhere without TLS inspection and prefer strict verification.
+RUN pip install --no-cache-dir \
+      --trusted-host pypi.org \
+      --trusted-host files.pythonhosted.org \
+      jupyter-server-proxy==4.5.0
