@@ -1,0 +1,44 @@
+# ~/.hermes/config.yaml for Pantry Raid
+#
+# Two open models, one MI300X:
+#   :8000  gemma-4-31b      -> the Head Chef (main agent) + vision
+#   :8001  gemma-4-26b-a4b  -> the brigade (every delegate_task subagent)
+#
+# Keys follow the Hermes Agent docs as of v0.23. Double-check against `hermes config`
+# on the installed version before a live event.
+
+model:
+  provider: custom
+  base_url: http://localhost:8000/v1
+  api_key: pantry-raid
+  default: gemma-4-31b
+
+# Subagents spawned with delegate_task run on the fast MoE model instead of the main one.
+delegation:
+  base_url: http://localhost:8001/v1
+  api_key: pantry-raid
+  model: gemma-4-26b-a4b
+  max_concurrent_children: 4
+  max_iterations: 20
+  oneshot_max_children: 0   # one-shot runs default to 2 children; the brigade needs 3 (0 = no cap)
+
+# vision_analyze on a custom endpoint goes through the auxiliary vision model.
+# Point it back at Gemma 4 31B, which is natively multimodal.
+auxiliary:
+  vision:
+    base_url: http://localhost:8000/v1
+    api_key: pantry-raid
+    model: gemma-4-31b
+    timeout: 180
+    download_timeout: 60
+
+# Keep the tool surface small: the brigade only needs a shell (to run the scanner),
+# file access (to see the photos), vision, delegation, memory and skills.
+# A small tool list keeps local models reliable. (Confirm the key name with `hermes tools`.)
+toolsets:
+  - terminal
+  - file
+  - vision
+  - delegation
+  - memory
+  - skills

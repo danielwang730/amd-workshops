@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 680" width="960" height="680">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/>
+    </marker>
+    <style>
+      text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; fill: #111827; }
+      .t { font-weight: 700; font-size: 16px; }
+      .s { font-size: 12px; fill: #4b5563; }
+      .w { fill: #ffffff; }
+      .line { stroke: #6b7280; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+      .dash { stroke: #9ca3af; stroke-width: 1.5; stroke-dasharray: 5 4; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="680" rx="16" fill="#ffffff" stroke="#e5e7eb"/>
+
+  <!-- Inputs -->
+  <rect x="30" y="30" width="200" height="110" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="130" y="58" text-anchor="middle" class="t">📸 What you've got</text>
+  <text x="130" y="82" text-anchor="middle" class="s">barcodes · package labels</text>
+  <text x="130" y="100" text-anchor="middle" class="s">fridge notes · receipts</text>
+  <text x="130" y="118" text-anchor="middle" class="s">+ your diet &amp; allergies</text>
+
+  <!-- App -->
+  <rect x="290" y="45" width="180" height="80" rx="12" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+  <text x="380" y="78" text-anchor="middle" class="t">🥫 Pantry Raid app</text>
+  <text x="380" y="100" text-anchor="middle" class="s">Gradio · :7860</text>
+  <path d="M230,85 L288,85" class="line"/>
+
+  <!-- Head chef -->
+  <rect x="530" y="30" width="400" height="120" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="730" y="58" text-anchor="middle" class="t" fill="#1d4ed8">👨‍🍳 Chef Pepper · Hermes Agent</text>
+  <text x="730" y="80" text-anchor="middle" class="s">head chef · API server :8642 · SOUL.md + pantry-raid skill</text>
+  <rect x="548" y="96" width="112" height="40" rx="8" fill="#ffffff" stroke="#93c5fd"/>
+  <text x="604" y="114" text-anchor="middle" class="s">🔎 scanner</text>
+  <text x="604" y="129" text-anchor="middle" class="s">zxing + OFF</text>
+  <rect x="674" y="96" width="112" height="40" rx="8" fill="#ffffff" stroke="#93c5fd"/>
+  <text x="730" y="121" text-anchor="middle" class="s">👀 vision_analyze</text>
+  <rect x="800" y="96" width="112" height="40" rx="8" fill="#ffffff" stroke="#93c5fd"/>
+  <text x="856" y="121" text-anchor="middle" class="s">🧠 memory</text>
+  <path d="M470,85 L528,85" class="line"/>
+
+  <!-- delegate -->
+  <text x="730" y="186" text-anchor="middle" class="s">delegate_task · 3 subagents in parallel</text>
+  <path d="M730,150 L730,170" stroke="#6b7280" stroke-width="2"/>
+  <path d="M730,196 L155,230" class="line"/>
+  <path d="M730,196 L415,230" class="line"/>
+  <path d="M730,196 L675,230" class="line"/>
+
+  <!-- Brigade -->
+  <rect x="40" y="232" width="230" height="78" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="155" y="262" text-anchor="middle" class="t" fill="#047857">🛡️ Diet Guardian</text>
+  <text x="155" y="284" text-anchor="middle" class="s">SAFE · CAUTION · AVOID per item</text>
+  <rect x="300" y="232" width="230" height="78" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="415" y="262" text-anchor="middle" class="t" fill="#c2410c">🍲 Line Cook: Comfort</text>
+  <text x="415" y="284" text-anchor="middle" class="s">one cozy recipe</text>
+  <rect x="560" y="232" width="230" height="78" rx="12" fill="#fdf4ff" stroke="#a21caf" stroke-width="2"/>
+  <text x="675" y="262" text-anchor="middle" class="t" fill="#86198f">🎲 Line Cook: Wildcard</text>
+  <text x="675" y="284" text-anchor="middle" class="s">one bold fusion recipe</text>
+
+  <!-- results back -->
+  <text x="480" y="655" text-anchor="middle" class="s">Head chef cross-checks recipes against the Guardian → disqualifies anything unsafe → plates the menu</text>
+
+  <!-- Hardware band -->
+  <rect x="30" y="380" width="900" height="235" rx="14" fill="#1f2937"/>
+  <text x="50" y="410" class="t w" style="fill:#ffffff">AMD Instinct MI300X · 192 GB HBM3 · one GPU</text>
+  <text x="910" y="410" text-anchor="end" class="s" style="fill:#d1d5db">ROCm · vLLM · all open weights, BF16, no quantization</text>
+
+  <rect x="500" y="452" width="400" height="130" rx="12" fill="#ed1c24"/>
+  <text x="700" y="484" text-anchor="middle" class="t" style="fill:#ffffff">vLLM :8000 · Gemma 4 31B (dense)</text>
+  <text x="700" y="508" text-anchor="middle" class="s" style="fill:#fee2e2">head chef + eyes (multimodal)</text>
+  <text x="700" y="530" text-anchor="middle" class="s" style="fill:#fee2e2">~62 GB weights · 64K context</text>
+  <text x="700" y="552" text-anchor="middle" class="s" style="fill:#fee2e2">--gpu-memory-utilization 0.50</text>
+
+  <rect x="60" y="452" width="400" height="130" rx="12" fill="#b91c1c"/>
+  <text x="260" y="484" text-anchor="middle" class="t" style="fill:#ffffff">vLLM :8001 · Gemma 4 26B-A4B (MoE)</text>
+  <text x="260" y="508" text-anchor="middle" class="s" style="fill:#fee2e2">the brigade · only 4B active params / token</text>
+  <text x="260" y="530" text-anchor="middle" class="s" style="fill:#fee2e2">~52 GB weights · fast parallel subagents</text>
+  <text x="260" y="552" text-anchor="middle" class="s" style="fill:#fee2e2">--gpu-memory-utilization 0.38</text>
+
+  <!-- Model links -->
+  <path d="M900,150 L900,450" class="dash"/>
+  <text x="890" y="330" text-anchor="end" class="s">chef + vision</text>
+  <path d="M155,310 L200,450" class="dash"/>
+  <path d="M415,310 L300,450" class="dash"/>
+  <path d="M675,310 L400,450" class="dash"/>
+</svg>
