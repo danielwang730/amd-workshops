@@ -46,7 +46,26 @@ Plus **📱 Bring your own**: scan a real snack from the booth table and it's lo
 
 **5-minute booth loop:** (models pre-warmed) open the app → "peanut trap" scenario → point at the Guardian's AVOID calls and the disqualified recipe → let a visitor scan a real snack → flip to the notebook's Rush Hour cell (64 diners at once) for the "one GPU" punchline.
 
-**15-minute stage version:** walk the notebook top to bottom. Courses 1–2 are pre-run; re-run the `amd-smi` cells live. Do the Rush Hour cell live. Run the peanut-trap Hermes cell so the audience sees the tool calls and the parallel `delegate_task`. Finish in the app with a volunteer's dietary restriction.
+**15-minute stage version:** walk the notebook top to bottom. Courses 1–2 are pre-run; re-run the `amd-smi` cells live. Do the Rush Hour cell live. In Course 5, switch to the **Hermes terminal** (chat on the left, `amd-smi` on the right) and run the five-beat script: say hi → teach it Mia's peanut allergy → `/new now` → the peanut trap (it remembers the allergy without being told, and the GPU spikes when three sub-agents start) → the granola follow-up. Finish in the app with a volunteer's dietary restriction.
+
+**Between visitors:** run the "🧽 Between visitors" cell to wipe Hermes' memory (it keeps a backup).
+
+## Optional: Open WebUI in front of Hermes
+
+If you want a browser chat window for Chef Pepper (instead of, or alongside, the terminal), Open WebUI can point at the Hermes API server. Run it on the droplet host once the Hermes gateway is up:
+
+```bash
+docker run -d --name open-webui --network=host \
+  -e PORT=3000 \
+  -e OPENAI_API_BASE_URL=http://localhost:8642/v1 \
+  -e OPENAI_API_KEY=pantry-raid \
+  -e ENABLE_OLLAMA_API=false \
+  -e WEBUI_AUTH=False \
+  -v open-webui:/app/backend/data \
+  ghcr.io/open-webui/open-webui:main
+```
+
+Then open `http://<droplet-ip>:3000` and pick the `hermes-agent` model. Two caveats: the env vars only apply on its first launch (after that, settings live in the `open-webui` volume), and photos uploaded there arrive as inline images rather than file paths, which the `pantry-raid` skill isn't built around. For photos, use the Pantry Raid app or the terminal.
 
 ## Setup (MI300X droplet)
 
@@ -82,6 +101,9 @@ This is a **draft**. Nothing has run on a GPU yet.
 - [ ] `vision_analyze` on a custom endpoint going through `auxiliary.vision` to Gemma 4 31B.
 - [ ] Whether `delegate_task` in API-server mode waits for all three children before answering.
 - [ ] Rush Hour numbers, to pick the right `DINERS` count for a good punchline.
+- [ ] The terminal chat: whether plain `hermes` or `hermes --tui` looks better on a booth screen, that `/new now` skips the confirmation, and that the allergy lands in `~/.hermes/memories/` and is recalled in the next session.
+- [ ] That blanking the memory files (the "Between visitors" cell) is a clean reset as far as Hermes is concerned.
+- [ ] Open WebUI (optional): that it lists `hermes-agent` and streams replies from the gateway.
 
 ## Ideas parked for later
 
