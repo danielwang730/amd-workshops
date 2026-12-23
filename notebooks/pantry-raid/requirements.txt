@@ -1,0 +1,6 @@
+# On top of the vllm/vllm-openai-rocm image (which already has torch, vllm, openai, requests, pillow)
+zxing-cpp
+gradio>=6
+jupyterlab
+# Only needed to regenerate the sample photos
+python-barcode

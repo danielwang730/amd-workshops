@@ -1,0 +1,220 @@
+{
+  "_note": "Fictional demo products. Barcodes use the EAN-13 '2xx' restricted-circulation prefix so they can never collide with a real retail product. Real barcodes fall through to Open Food Facts.",
+  "products": [
+    {
+      "sku": "cocoa-cloud",
+      "barcode": "2001234500012",
+      "name": "Cocoa Cloud Hazelnut Spread",
+      "brand": "Cocoa Cloud",
+      "quantity": "350 g",
+      "ingredients": "Sugar, palm oil, hazelnuts (13%), skimmed milk powder (8.7%), fat-reduced cocoa (7.4%), emulsifier: soy lecithin, vanillin.",
+      "allergens": [
+        "milk",
+        "tree nuts (hazelnut)",
+        "soy"
+      ],
+      "may_contain": [],
+      "labels": [
+        "vegetarian"
+      ],
+      "nutrition_per_100g": {
+        "kcal": 539,
+        "fat_g": 30.9,
+        "sat_fat_g": 10.6,
+        "carbs_g": 57.5,
+        "sugars_g": 56.3,
+        "protein_g": 6.3,
+        "salt_g": 0.11
+      },
+      "nutri_score": "E"
+    },
+    {
+      "sku": "thai-noodle-kit",
+      "barcode": "2002468000026",
+      "name": "Thai Peanut Noodle Kit",
+      "brand": "Golden Lantern",
+      "quantity": "155 g",
+      "ingredients": "Rice noodles (rice, water). Sauce packet: sugar, peanut butter (roasted peanuts), soy sauce (water, soybeans, wheat, salt), rice vinegar, toasted sesame oil, garlic, red chili flakes, ginger, lime juice concentrate.",
+      "allergens": [
+        "peanuts",
+        "soy",
+        "wheat (gluten)",
+        "sesame"
+      ],
+      "may_contain": [],
+      "labels": [
+        "vegan"
+      ],
+      "nutrition_per_100g": {
+        "kcal": 412,
+        "fat_g": 11.2,
+        "sat_fat_g": 1.9,
+        "carbs_g": 66.0,
+        "sugars_g": 14.5,
+        "protein_g": 10.1,
+        "salt_g": 2.4
+      },
+      "nutri_score": "D"
+    },
+    {
+      "sku": "oat-drink",
+      "barcode": "2003579100032",
+      "name": "Barista Oat Drink",
+      "brand": "Moo-Free",
+      "quantity": "1 L",
+      "ingredients": "Water, oats (10%), rapeseed oil, acidity regulator: dipotassium phosphate, calcium carbonate, sea salt, vitamins (D2, riboflavin, B12).",
+      "allergens": [
+        "oats (gluten)"
+      ],
+      "may_contain": [],
+      "labels": [
+        "vegan",
+        "dairy-free"
+      ],
+      "nutrition_per_100g": {
+        "kcal": 59,
+        "fat_g": 3.0,
+        "sat_fat_g": 0.3,
+        "carbs_g": 6.6,
+        "sugars_g": 3.4,
+        "protein_g": 1.0,
+        "salt_g": 0.1
+      },
+      "nutri_score": "B"
+    },
+    {
+      "sku": "eggs",
+      "barcode": "2004680200048",
+      "name": "Free-Range Large Eggs (12)",
+      "brand": "Sunrise Farm",
+      "quantity": "12 eggs",
+      "ingredients": "Free-range hen eggs.",
+      "allergens": [
+        "eggs"
+      ],
+      "may_contain": [],
+      "labels": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "nutrition_per_100g": {
+        "kcal": 143,
+        "fat_g": 9.5,
+        "sat_fat_g": 3.1,
+        "carbs_g": 0.7,
+        "sugars_g": 0.4,
+        "protein_g": 12.6,
+        "salt_g": 0.36
+      },
+      "nutri_score": "A"
+    },
+    {
+      "sku": "penne",
+      "barcode": "2005791300054",
+      "name": "Penne Rigate",
+      "brand": "Nonna Rosa",
+      "quantity": "500 g",
+      "ingredients": "Durum wheat semolina, water.",
+      "allergens": [
+        "wheat (gluten)"
+      ],
+      "may_contain": [
+        "eggs",
+        "soy"
+      ],
+      "labels": [
+        "vegan"
+      ],
+      "nutrition_per_100g": {
+        "kcal": 359,
+        "fat_g": 2.0,
+        "sat_fat_g": 0.5,
+        "carbs_g": 70.9,
+        "sugars_g": 3.5,
+        "protein_g": 12.5,
+        "salt_g": 0.01
+      },
+      "nutri_score": "A"
+    },
+    {
+      "sku": "black-beans",
+      "barcode": "2006802400060",
+      "name": "Chipotle Black Beans",
+      "brand": "Smoky Trail",
+      "quantity": "425 g",
+      "ingredients": "Black beans, water, tomato paste, onion, chipotle peppers in adobo (chipotle peppers, vinegar, tomato, salt, garlic), sea salt, cumin, garlic.",
+      "allergens": [],
+      "may_contain": [],
+      "labels": [
+        "vegan",
+        "gluten-free"
+      ],
+      "nutrition_per_100g": {
+        "kcal": 91,
+        "fat_g": 0.5,
+        "sat_fat_g": 0.1,
+        "carbs_g": 15.8,
+        "sugars_g": 1.2,
+        "protein_g": 5.6,
+        "salt_g": 0.9
+      },
+      "nutri_score": "A"
+    },
+    {
+      "sku": "tuna",
+      "barcode": "2007913500076",
+      "name": "Chunk Light Tuna in Water",
+      "brand": "Harbor Line",
+      "quantity": "142 g",
+      "ingredients": "Light skipjack tuna, water, salt.",
+      "allergens": [
+        "fish"
+      ],
+      "may_contain": [],
+      "labels": [
+        "gluten-free",
+        "dairy-free"
+      ],
+      "nutrition_per_100g": {
+        "kcal": 116,
+        "fat_g": 0.8,
+        "sat_fat_g": 0.2,
+        "carbs_g": 0.0,
+        "sugars_g": 0.0,
+        "protein_g": 25.5,
+        "salt_g": 0.8
+      },
+      "nutri_score": "A"
+    },
+    {
+      "sku": "granola",
+      "barcode": "2008024600082",
+      "name": "Honey Peanut Crunch Granola",
+      "brand": "Nutty Buddy",
+      "quantity": "400 g",
+      "ingredients": "Whole grain oats, honey (12%), roasted peanuts (10%), sugar, sunflower oil, rice crisps (rice flour, sugar, salt), almonds, natural flavor.",
+      "allergens": [
+        "oats (gluten)",
+        "peanuts",
+        "tree nuts (almond)"
+      ],
+      "may_contain": [
+        "milk",
+        "sesame"
+      ],
+      "labels": [
+        "vegetarian"
+      ],
+      "nutrition_per_100g": {
+        "kcal": 468,
+        "fat_g": 17.4,
+        "sat_fat_g": 2.6,
+        "carbs_g": 64.0,
+        "sugars_g": 24.8,
+        "protein_g": 11.9,
+        "salt_g": 0.3
+      },
+      "nutri_score": "C"
+    }
+  ]
+}
